@@ -1,0 +1,20 @@
+{
+  "name": "subprocess32",
+  "package": "subprocess32",
+  "version": "1.0.0",
+  "title": "مكتبة subprocess32 — مكتبة subprocess32 للغة APL للغة APL",
+  "description": "مكتبة subprocess32 للغة APL. كلمات عربية للغة APL تلف حزمة subprocess32.",
+  "entry": "subprocess32_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "subprocess32"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "subprocess32"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-subprocess32"
+}
