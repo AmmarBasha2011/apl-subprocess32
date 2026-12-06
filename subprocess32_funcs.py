@@ -1,8 +1,8 @@
 """مولّد تلقائياً — مكتبة subprocess32 لـ APL.
 
-مكتبة subprocess32 للغة APL.
+مكتبة subprocess32 — مكتبة subprocess32 للغة APL للغة APL.
 
-كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية subprocess32، وتُرجم كل اسم إلى مسار
+كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية subprocess، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
 """
 
@@ -36,12 +36,12 @@ SUBPROCESS32_CONSTS = {
     "سوبروسيس_32_ستداوت": "subprocess.STDOUT",
 }
 
-IMPORT_MODULES = ['subprocess', 'subprocess32']
-IMPORT_CHECK = r"(?<![\w.])(?:subprocess32)\."
+IMPORT_MODULES = ['subprocess']
+IMPORT_CHECK = r"(?<![\w.])(?:subprocess)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 SUBPROCESS32_HELP = [
-    "# subprocess32 - مكتبة subprocess32 للغة APL",
+    "# subprocess32 - مكتبة subprocess32 — مكتبة subprocess32 للغة APL للغة APL",
 ]
 
 _SUBPROCESS32_TOKEN = re.compile(
