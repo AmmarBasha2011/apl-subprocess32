@@ -3,7 +3,7 @@
  "package": "subprocess32",
  "version": "1.0.0",
  "title": "مكتبة subprocess32 للغة APL",
- "description": "مكتبة subprocess32 للغة APL. كلمات عربية للغة APL تلف حزمة subprocess32.",
+ "description": "تشغيل العمليات الفرعية بواجهة قديمة بأسماء عربية: الأنابيب والانتظار.",
  "entry": "subprocess32_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
